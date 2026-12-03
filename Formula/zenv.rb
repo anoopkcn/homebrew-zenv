@@ -1,28 +1,28 @@
 class Zenv < Formula
   desc "Python virtual environment manager for HPC and development systems"
   homepage "https://github.com/anoopkcn/zenv"
-  version "0.34.2"
+  version "0.34.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/anoopkcn/zenv/releases/download/v0.34.2/zenv-aarch64-macos.tar.gz"
-      sha256 "2a9e6964cf81c989370161f340a857a77bb66554e2a8761909c8e7c5b8f12c15"
+      url "https://github.com/anoopkcn/zenv/releases/download/v0.34.3/zenv-aarch64-macos.tar.gz"
+      sha256 "2ca0b02bcbd7c449b80931f0c31ec699ec9abe33f39b8c03c5c180a76c9cf5e5"
     end
     on_intel do
-      url "https://github.com/anoopkcn/zenv/releases/download/v0.34.2/zenv-x86_64-macos.tar.gz"
-      sha256 "9b878b727bc885a806bcac93ddcfa6184f742fc75120e8cbdfe8cabb3d94327d"
+      url "https://github.com/anoopkcn/zenv/releases/download/v0.34.3/zenv-x86_64-macos.tar.gz"
+      sha256 "8fcb6e229ad99e1ca6a91fb696a39650f2767ad9650e9ffbb3e1e9cc1f9f22d0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/anoopkcn/zenv/releases/download/v0.34.2/zenv-aarch64-linux-musl.tar.gz"
-      sha256 "294d0b1f798d10a4cd7b589384fdeae77824aa27c1dbcd6aea2f6db3a08d30a0"
+      url "https://github.com/anoopkcn/zenv/releases/download/v0.34.3/zenv-aarch64-linux-musl.tar.gz"
+      sha256 "0032cc56a0a2a428e9696b77da958cd6c86fe1e8cc4895aca6aa1ca4a3a29432"
     end
     on_intel do
-      url "https://github.com/anoopkcn/zenv/releases/download/v0.34.2/zenv-x86_64-linux-musl.tar.gz"
-      sha256 "84fdc8a6bbbaa4049119eef1dec9c7e2650bcb4b664548b260edf53c9cc8ed9c"
+      url "https://github.com/anoopkcn/zenv/releases/download/v0.34.3/zenv-x86_64-linux-musl.tar.gz"
+      sha256 "322e2e9bdee2527bf7f8c3b1f1e52683174d2ba67c23a3e2198d3694d9a87f59"
     end
   end
 
